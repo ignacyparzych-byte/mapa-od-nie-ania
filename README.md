@@ -1,0 +1,1 @@
+# mapa-od-nie-ania
